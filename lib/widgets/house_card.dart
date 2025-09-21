@@ -25,7 +25,6 @@ class _ItemCardState extends State<ItemCard> {
       child: InkWell(
         onTap: widget.onTap,
         child: Padding(
-          // Correction 1: Reduced padding to create more vertical space.
           padding: const EdgeInsets.all(16.0),
           child: Column(
             mainAxisAlignment: MainAxisAlignment.start,
@@ -43,7 +42,6 @@ class _ItemCardState extends State<ItemCard> {
                   ),
                 ),
               ),
-              // Correction 2: Reduced the SizedBox height to fix the overflow.
               SizedBox(height: 5),
               Text(
                 widget.item.category!,
